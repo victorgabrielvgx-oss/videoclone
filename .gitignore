@@ -2,3 +2,5 @@ node_modules/
 .hypit/
 # Vídeo de referência (62 MB) fica no Google Drive: Brutos/proposito-de-deus.mp4
 references/proposito-de-deus/source.mp4
+# Recorte derivado do vídeo de referência (refaça com hypit media cut; ver README da produção)
+productions/tempo-que-importa/assets/palco.mp4

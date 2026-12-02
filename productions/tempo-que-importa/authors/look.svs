@@ -1,0 +1,154 @@
+<?svml using="@hypit/recipe@1"?>
+<sheet version="1">
+  film.vertical { background: #0E0F0C; }
+
+  visual.speaker { clip: frame; }
+
+  caption.base {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.775;
+    width: 0.86;
+    height: 0.2;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: fixed;
+    wrap: word;
+    max-lines: 4;
+    max-words-per-line: 4;
+    line-height: 1.12;
+    letter-spacing: -1;
+    word-gap: 16;
+    size: 84;
+    fill: #FFFFFF;
+    shadow-color: #000000;
+    shadow-opacity: 0.6;
+    shadow-x: 0;
+    shadow-y: 4;
+    shadow-blur: 10;
+    shadow-spread: 0;
+    background: #00000000;
+    padding: "0";
+    radius: 0;
+    karaoke: current;
+    karaoke-transition: step;
+    active-fill: #1FA6E0;
+    active-response: none;
+    cue-enter: pop;
+    cue-enter-frames: 4;
+    cue-exit: fade;
+    cue-exit-frames: 2;
+    lead-frames: 2;
+    tail-frames: 4;
+    handoff: cut;
+  }
+
+  caption.hook {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.42;
+    width: 0.84;
+    height: 0.6;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: fixed;
+    wrap: word;
+    max-lines: 8;
+    max-words-per-line: 2;
+    line-height: 1.0;
+    letter-spacing: -4;
+    word-gap: 22;
+    size: 124;
+    fill: #0B0B0B;
+    background: #00000000;
+    padding: "0";
+    radius: 0;
+    atom-reveal: on-start;
+    karaoke: current;
+    karaoke-transition: step;
+    active-fill: #1FA6E0;
+    active-response: none;
+    cue-enter: none;
+    cue-exit: none;
+    lead-frames: 0;
+    tail-frames: 4;
+    handoff: cut;
+  }
+
+  caption.echo {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.5;
+    width: 0.86;
+    height: 0.3;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: fixed;
+    wrap: word;
+    max-lines: 4;
+    max-words-per-line: 5;
+    line-height: 1.25;
+    letter-spacing: 0;
+    word-gap: 16;
+    size: 68;
+    fill: #F2F2F2;
+    background: #00000000;
+    padding: "0";
+    radius: 0;
+    atom-reveal: on-start;
+    karaoke: off;
+    cue-enter: fade;
+    cue-enter-frames: 6;
+    cue-exit: none;
+    lead-frames: 0;
+    tail-frames: 4;
+    handoff: cut;
+  }
+
+  caption.closing {
+    stack-order: 70;
+    x: 0.5;
+    y: 0.775;
+    width: 0.9;
+    height: 0.22;
+    anchor-x: center;
+    anchor-y: center;
+    align: center;
+    block-align: center;
+    inline-size: fixed;
+    wrap: word;
+    max-lines: 5;
+    max-words-per-line: 3;
+    line-height: 1.05;
+    letter-spacing: -1;
+    word-gap: 18;
+    size: 104;
+    fill: #FFFFFF;
+    shadow-color: #000000;
+    shadow-opacity: 0.6;
+    shadow-x: 0;
+    shadow-y: 4;
+    shadow-blur: 10;
+    shadow-spread: 0;
+    background: #00000000;
+    padding: "0";
+    radius: 0;
+    karaoke: current;
+    karaoke-transition: step;
+    active-fill: #1FA6E0;
+    active-response: none;
+    cue-enter: pop;
+    cue-enter-frames: 4;
+    cue-exit: fade;
+    cue-exit-frames: 3;
+    lead-frames: 2;
+    tail-frames: 0;
+    handoff: cut;
+  }
+</sheet>

@@ -1,0 +1,123 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="whisperx" from="@hypit/whisperx@1"/>
+  <import as="semantic" from="@hypit/narrative-temporal@1"/>
+  <import as="narrative-caption" from="@hypit/narrative-caption@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="caption-fine" from="@hypit/caption-fine@1"/>
+  <import as="fonts" from="@hypit/fontsource@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="look" source="./look.svs"/>
+
+  <!-- Roteiro novo, na mesma estrutura do original "propósito de Deus":
+       gancho → porquê → crescendo em três → frase-eco no cartão preto → ordens → gancho de volta. -->
+  <script id="story">
+    <fala>
+      @{hook}Você tem tempo para tudo, menos para aquilo que realmente importa na sua vida.@{/hook} ||
+      @{reveal!}Porque é mais fácil || se distrair || do que encarar. ||
+      A gente rola a tela, || responde mensagem, || assiste mais um vídeo, ||
+      e diz que amanhã || vai ser diferente. ||
+      Só que quanto mais || você adia, || quanto mais || você empurra, || quanto mais || você se distrai, ||
+      mais longe fica || daquilo que você ama. ||
+      Você pode || encher a agenda, || pode lotar o dia, || pode correr || o quanto quiser. ||
+      Mas no fim do dia, || o que fica || é quem estava || do seu lado. ||
+      @{card-in!}@{echo}Tudo aquilo que você adia, um dia vai te cobrar.@{/echo} ||
+      @{card-out!}Então hoje, || desligue aquilo || que precisa ser desligado, ||
+      abrace quem || precisa ser abraçado, || e diga aquilo || que precisa ser dito. ||
+      @{closing}Porque você tem tempo || para tudo, menos || para aquilo que || realmente importa.@{/closing}
+    </fala>
+  </script>
+
+  <space:Canvas id="vertical" width="1080" height="1920"/>
+  <space:Frame id="full" within={vertical.bounds} left="0%" top="0%" right="100%" bottom="100%"/>
+  <space:Frame id="speaker-frame" within={vertical.bounds} left="0px" top="0px" right="1080px" bottom="1000px"/>
+  <space:Extent id="card-size" width="1080" height="1920"/>
+  <!-- Amplia 1,25×: a faixa y 150–950 do original preenche o quadro de 1000 px;
+       as legendas gravadas no original (y ≈ 1095+) ficam fora do recorte. -->
+  <space:Map id="speaker-zoom" xx="1.25" xy="0" yx="0" yy="1.25" tx="-135" ty="-187.5"/>
+
+  <!-- Material: narração sintetizada do roteiro novo + filmagem do palco (sem som) -->
+  <asset:Audio id="narration-file" src="../assets/narracao.wav"/>
+  <asset:Video id="stage-file" src="../assets/palco.mp4"/>
+  <asset:Image id="white-card" src="../assets/white-card.png"/>
+  <asset:Image id="black-card" src="../assets/black-card.png"/>
+
+  <time:Clock id="clock" frame-rate="30"/>
+  <mediaop:Normalize id="narration-media" source={narration-file} clock={clock}
+    video="none" audio="default" span-authority="audio"/>
+  <mediaop:Normalize id="stage-media" source={stage-file} clock={clock}
+    video="primary-moving" audio="none" span-authority="video"/>
+  <whisperx:Alignment id="fala-semantic" narrative={story}
+    segment={story.segment.fala} media={narration-media.media}
+    domain={narration-media.domain} language="pt"/>
+
+  <time:Timeline id="program" clock={clock} end="fala.end">
+    <time:Window id="fala" from="start" for={narration-media.extent}/>
+  </time:Timeline>
+
+  <semantic:Projection id="story-time" narrative={story} timeline={program.timeline}>
+    <semantic:Map alignment={fala-semantic.alignment} domain={narration-media.domain} window={program.fala}/>
+  </semantic:Projection>
+
+  <!-- Eventos ancorados nas palavras do roteiro -->
+  <semantic:Window id="hook" projection={story-time} during={story.selection.hook}/>
+  <semantic:Window id="echo" projection={story-time} during={story.selection.echo}/>
+  <semantic:Window id="closing" projection={story-time} during={story.selection.closing}/>
+  <semantic:Instant id="reveal" projection={story-time} at={story.moment.reveal}/>
+  <semantic:Instant id="card-in" projection={story-time} at={story.moment.card-in}/>
+  <semantic:Instant id="card-out" projection={story-time} at={story.moment.card-out}/>
+  <time:Window id="white-card-window" timeline={program.timeline} from="start" until={reveal}/>
+  <time:Window id="black-card-window" timeline={program.timeline} from={card-in} until={card-out}/>
+
+  <audio:Track id="voice" timeline={program.timeline}>
+    <audio:Clip id="narration" source={narration-media.media} during={program.fala}/>
+  </audio:Track>
+
+  <visual:Track id="speaker" timeline={program.timeline}>
+    <visual:Clip id="stage" media={stage-media.media} during={program.fala}
+      frame={speaker-frame} z="10" mapping={speaker-zoom}
+      treatment={look.visual.speaker}/>
+  </visual:Track>
+
+  <visual:Track id="cards" timeline={program.timeline}>
+    <visual:Clip id="hook-card" image={white-card} extent={card-size}
+      during={white-card-window} frame={full} z="50" fit="cover"/>
+    <visual:Clip id="echo-card" image={black-card} extent={card-size}
+      during={black-card-window} frame={full} z="50" fit="cover"/>
+  </visual:Track>
+
+  <fonts:Face id="sans" package="@fontsource-variable/montserrat" weight="800" style="normal"/>
+  <fonts:Face id="sans-heavy" package="@fontsource-variable/montserrat" weight="900" style="normal"/>
+  <fonts:Face id="serif-italic" package="@fontsource-variable/playfair-display" weight="500" style="italic"/>
+  <caption-fine:Style id="base-style" recipe={look.caption.base} font={sans}/>
+  <caption-fine:Style id="hook-style" recipe={look.caption.hook} font={sans-heavy}/>
+  <caption-fine:Style id="echo-style" recipe={look.caption.echo} font={serif-italic}/>
+  <caption-fine:Style id="closing-style" recipe={look.caption.closing} font={serif-italic}/>
+
+  <narrative-caption:Timing id="caption-timing" document={story.caption}
+    binding={story.caption-binding} projection={story-time}/>
+  <caption-fine:Caption id="captions" document={story.caption} timing={caption-timing}
+    timeline={program.timeline} within={vertical.bounds}>
+    <caption-fine:Use style={base-style}/>
+    <caption-fine:Use during={hook} style={hook-style}/>
+    <caption-fine:Use during={echo} style={echo-style}/>
+    <caption-fine:Use during={closing} style={closing-style}/>
+  </caption-fine:Caption>
+
+  <film:Film id="main" canvas={vertical.canvas} timeline={program.timeline}
+    appearance={look.film.vertical}>
+    <film:Track source={speaker.visual}/>
+    <film:Track source={voice.audio}/>
+    <film:Track source={cards.visual}/>
+    <film:Track source={captions.visual}/>
+  </film:Film>
+
+  <html:Video id="final" composition={main.composition} timeline={program.timeline}/>
+</svml>
