@@ -1,0 +1,1511 @@
+{
+  "format": "hypit.transcript@1",
+  "source": "/home/user/videoclone/references/proposito-de-deus/source.mp4",
+  "language": "pt",
+  "audio_seconds": 79.509,
+  "passages": [
+    {
+      "text": "Você foge de tudo, menos do propósito de Deus sobre a sua vida.",
+      "start_seconds": 0.351,
+      "end_seconds": 4.852,
+      "words": [
+        {
+          "text": "Você",
+          "start_seconds": 0.351,
+          "end_seconds": 0.591,
+          "score": 0.999
+        },
+        {
+          "text": "foge",
+          "start_seconds": 0.711,
+          "end_seconds": 0.991,
+          "score": 0.875
+        },
+        {
+          "text": "de",
+          "start_seconds": 1.051,
+          "end_seconds": 1.131,
+          "score": 1
+        },
+        {
+          "text": "tudo,",
+          "start_seconds": 1.291,
+          "end_seconds": 1.651,
+          "score": 0.9
+        },
+        {
+          "text": "menos",
+          "start_seconds": 1.991,
+          "end_seconds": 2.412,
+          "score": 0.9
+        },
+        {
+          "text": "do",
+          "start_seconds": 2.452,
+          "end_seconds": 2.532,
+          "score": 0.776
+        },
+        {
+          "text": "propósito",
+          "start_seconds": 2.592,
+          "end_seconds": 3.272,
+          "score": 0.881
+        },
+        {
+          "text": "de",
+          "start_seconds": 3.292,
+          "end_seconds": 3.392,
+          "score": 0.788
+        },
+        {
+          "text": "Deus",
+          "start_seconds": 3.492,
+          "end_seconds": 3.772,
+          "score": 0.833
+        },
+        {
+          "text": "sobre",
+          "start_seconds": 3.872,
+          "end_seconds": 4.132,
+          "score": 0.721
+        },
+        {
+          "text": "a",
+          "start_seconds": 4.152,
+          "end_seconds": 4.172,
+          "score": 0.985
+        },
+        {
+          "text": "sua",
+          "start_seconds": 4.272,
+          "end_seconds": 4.472,
+          "score": 0.777
+        },
+        {
+          "text": "vida.",
+          "start_seconds": 4.532,
+          "end_seconds": 4.852,
+          "score": 0.942
+        }
+      ]
+    },
+    {
+      "text": "Porque isso é natural do ser humano.",
+      "start_seconds": 5.172,
+      "end_seconds": 6.853,
+      "words": [
+        {
+          "text": "Porque",
+          "start_seconds": 5.172,
+          "end_seconds": 5.452,
+          "score": 0.843
+        },
+        {
+          "text": "isso",
+          "start_seconds": 5.512,
+          "end_seconds": 5.672,
+          "score": 0.816
+        },
+        {
+          "text": "é",
+          "start_seconds": 5.712,
+          "end_seconds": 5.752,
+          "score": 0.188
+        },
+        {
+          "text": "natural",
+          "start_seconds": 5.792,
+          "end_seconds": 6.253,
+          "score": 0.901
+        },
+        {
+          "text": "do",
+          "start_seconds": 6.293,
+          "end_seconds": 6.353,
+          "score": 0.821
+        },
+        {
+          "text": "ser",
+          "start_seconds": 6.433,
+          "end_seconds": 6.553,
+          "score": 0.931
+        },
+        {
+          "text": "humano.",
+          "start_seconds": 6.573,
+          "end_seconds": 6.853,
+          "score": 0.757
+        }
+      ]
+    },
+    {
+      "text": "A gente quer fugir daquilo que nos dá medo, daquilo que nos confronta, daquilo que vai fazer mal.",
+      "start_seconds": 7.053,
+      "end_seconds": 11.794,
+      "words": [
+        {
+          "text": "A",
+          "start_seconds": 7.053,
+          "end_seconds": 7.093,
+          "score": 0.995
+        },
+        {
+          "text": "gente",
+          "start_seconds": 7.133,
+          "end_seconds": 7.313,
+          "score": 0.956
+        },
+        {
+          "text": "quer",
+          "start_seconds": 7.333,
+          "end_seconds": 7.453,
+          "score": 0.688
+        },
+        {
+          "text": "fugir",
+          "start_seconds": 7.573,
+          "end_seconds": 7.953,
+          "score": 0.765
+        },
+        {
+          "text": "daquilo",
+          "start_seconds": 7.973,
+          "end_seconds": 8.213,
+          "score": 0.665
+        },
+        {
+          "text": "que",
+          "start_seconds": 8.233,
+          "end_seconds": 8.313,
+          "score": 0.834
+        },
+        {
+          "text": "nos",
+          "start_seconds": 8.353,
+          "end_seconds": 8.493,
+          "score": 0.835
+        },
+        {
+          "text": "dá",
+          "start_seconds": 8.513,
+          "end_seconds": 8.653,
+          "score": 0.884
+        },
+        {
+          "text": "medo,",
+          "start_seconds": 8.713,
+          "end_seconds": 9.153,
+          "score": 0.914
+        },
+        {
+          "text": "daquilo",
+          "start_seconds": 9.473,
+          "end_seconds": 9.733,
+          "score": 0.875
+        },
+        {
+          "text": "que",
+          "start_seconds": 9.773,
+          "end_seconds": 9.853,
+          "score": 0.712
+        },
+        {
+          "text": "nos",
+          "start_seconds": 9.893,
+          "end_seconds": 10.033,
+          "score": 0.988
+        },
+        {
+          "text": "confronta,",
+          "start_seconds": 10.073,
+          "end_seconds": 10.734,
+          "score": 0.946
+        },
+        {
+          "text": "daquilo",
+          "start_seconds": 10.754,
+          "end_seconds": 10.974,
+          "score": 0.907
+        },
+        {
+          "text": "que",
+          "start_seconds": 10.994,
+          "end_seconds": 11.094,
+          "score": 0.667
+        },
+        {
+          "text": "vai",
+          "start_seconds": 11.114,
+          "end_seconds": 11.234,
+          "score": 0.838
+        },
+        {
+          "text": "fazer",
+          "start_seconds": 11.274,
+          "end_seconds": 11.554,
+          "score": 0.983
+        },
+        {
+          "text": "mal.",
+          "start_seconds": 11.614,
+          "end_seconds": 11.794,
+          "score": 0.986
+        }
+      ]
+    },
+    {
+      "text": "É melhor deixar para depois.",
+      "start_seconds": 12.034,
+      "end_seconds": 13.914,
+      "words": [
+        {
+          "text": "É",
+          "start_seconds": 12.034,
+          "end_seconds": 12.074,
+          "score": 0.999
+        },
+        {
+          "text": "melhor",
+          "start_seconds": 12.134,
+          "end_seconds": 12.354,
+          "score": 0.856
+        },
+        {
+          "text": "deixar",
+          "start_seconds": 12.394,
+          "end_seconds": 12.654,
+          "score": 0.81
+        },
+        {
+          "text": "para",
+          "start_seconds": 12.714,
+          "end_seconds": 12.834,
+          "score": 0.758
+        },
+        {
+          "text": "depois.",
+          "start_seconds": 12.894,
+          "end_seconds": 13.914,
+          "score": 0.874
+        }
+      ]
+    },
+    {
+      "text": "Só que quanto mais eu adio, quanto mais eu demoro, quanto mais eu empurro, essa dívida vai ficando maior.",
+      "start_seconds": 14.255,
+      "end_seconds": 20.516,
+      "words": [
+        {
+          "text": "Só",
+          "start_seconds": 14.255,
+          "end_seconds": 14.315,
+          "score": 0.859
+        },
+        {
+          "text": "que",
+          "start_seconds": 14.355,
+          "end_seconds": 14.435,
+          "score": 0.686
+        },
+        {
+          "text": "quanto",
+          "start_seconds": 14.515,
+          "end_seconds": 14.755,
+          "score": 0.831
+        },
+        {
+          "text": "mais",
+          "start_seconds": 14.875,
+          "end_seconds": 15.275,
+          "score": 0.903
+        },
+        {
+          "text": "eu",
+          "start_seconds": 15.315,
+          "end_seconds": 15.435,
+          "score": 0.786
+        },
+        {
+          "text": "adio,",
+          "start_seconds": 15.475,
+          "end_seconds": 15.955,
+          "score": 0.699
+        },
+        {
+          "text": "quanto",
+          "start_seconds": 15.995,
+          "end_seconds": 16.235,
+          "score": 0.8
+        },
+        {
+          "text": "mais",
+          "start_seconds": 16.315,
+          "end_seconds": 16.695,
+          "score": 0.806
+        },
+        {
+          "text": "eu",
+          "start_seconds": 16.735,
+          "end_seconds": 16.795,
+          "score": 0.434
+        },
+        {
+          "text": "demoro,",
+          "start_seconds": 16.815,
+          "end_seconds": 17.295,
+          "score": 0.627
+        },
+        {
+          "text": "quanto",
+          "start_seconds": 17.335,
+          "end_seconds": 17.555,
+          "score": 0.786
+        },
+        {
+          "text": "mais",
+          "start_seconds": 17.595,
+          "end_seconds": 17.875,
+          "score": 0.983
+        },
+        {
+          "text": "eu",
+          "start_seconds": 17.915,
+          "end_seconds": 17.995,
+          "score": 0.366
+        },
+        {
+          "text": "empurro,",
+          "start_seconds": 18.075,
+          "end_seconds": 18.596,
+          "score": 0.677
+        },
+        {
+          "text": "essa",
+          "start_seconds": 18.636,
+          "end_seconds": 18.876,
+          "score": 0.65
+        },
+        {
+          "text": "dívida",
+          "start_seconds": 18.936,
+          "end_seconds": 19.196,
+          "score": 0.528
+        },
+        {
+          "text": "vai",
+          "start_seconds": 19.236,
+          "end_seconds": 19.336,
+          "score": 0.865
+        },
+        {
+          "text": "ficando",
+          "start_seconds": 19.376,
+          "end_seconds": 19.696,
+          "score": 0.585
+        },
+        {
+          "text": "maior.",
+          "start_seconds": 19.736,
+          "end_seconds": 20.516,
+          "score": 0.89
+        }
+      ]
+    },
+    {
+      "text": "Você pode se esconder o que for, onde for, como você quiser.",
+      "start_seconds": 20.736,
+      "end_seconds": 25.977,
+      "words": [
+        {
+          "text": "Você",
+          "start_seconds": 20.736,
+          "end_seconds": 20.896,
+          "score": 0.908
+        },
+        {
+          "text": "pode",
+          "start_seconds": 20.956,
+          "end_seconds": 21.136,
+          "score": 0.94
+        },
+        {
+          "text": "se",
+          "start_seconds": 21.176,
+          "end_seconds": 21.216,
+          "score": 1
+        },
+        {
+          "text": "esconder",
+          "start_seconds": 21.256,
+          "end_seconds": 21.956,
+          "score": 0.88
+        },
+        {
+          "text": "o",
+          "start_seconds": 22.316,
+          "end_seconds": 22.377,
+          "score": 0.677
+        },
+        {
+          "text": "que",
+          "start_seconds": 22.597,
+          "end_seconds": 22.737,
+          "score": 0.797
+        },
+        {
+          "text": "for,",
+          "start_seconds": 22.917,
+          "end_seconds": 23.317,
+          "score": 0.897
+        },
+        {
+          "text": "onde",
+          "start_seconds": 23.857,
+          "end_seconds": 24.117,
+          "score": 0.925
+        },
+        {
+          "text": "for,",
+          "start_seconds": 24.277,
+          "end_seconds": 24.577,
+          "score": 0.979
+        },
+        {
+          "text": "como",
+          "start_seconds": 24.977,
+          "end_seconds": 25.217,
+          "score": 0.786
+        },
+        {
+          "text": "você",
+          "start_seconds": 25.277,
+          "end_seconds": 25.517,
+          "score": 0.996
+        },
+        {
+          "text": "quiser.",
+          "start_seconds": 25.557,
+          "end_seconds": 25.977,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "text": "Mas onde você for, Deus te acha.",
+      "start_seconds": 26.558,
+      "end_seconds": 28.398,
+      "words": [
+        {
+          "text": "Mas",
+          "start_seconds": 26.558,
+          "end_seconds": 26.778,
+          "score": 0.802
+        },
+        {
+          "text": "onde",
+          "start_seconds": 26.838,
+          "end_seconds": 27.018,
+          "score": 0.916
+        },
+        {
+          "text": "você",
+          "start_seconds": 27.078,
+          "end_seconds": 27.318,
+          "score": 0.981
+        },
+        {
+          "text": "for,",
+          "start_seconds": 27.418,
+          "end_seconds": 27.598,
+          "score": 0.958
+        },
+        {
+          "text": "Deus",
+          "start_seconds": 27.638,
+          "end_seconds": 27.818,
+          "score": 0.788
+        },
+        {
+          "text": "te",
+          "start_seconds": 27.838,
+          "end_seconds": 27.918,
+          "score": 0.728
+        },
+        {
+          "text": "acha.",
+          "start_seconds": 27.998,
+          "end_seconds": 28.398,
+          "score": 0.714
+        }
+      ]
+    },
+    {
+      "text": "você pode dizer, não, eu não quero, para mim não dá, porque se tem alguém que sabe daquilo que Deus tem para a sua vida, é você, e você mais do que ninguém sabe, o que você precisa ajustar na sua vida, os problemas que você precisa encarar, e as coisas que você tem deixado de lado, e Deus está dizendo, enfrenta, porque é no enfrentamento que vem a transformação, tudo aquilo que você não enfrenta, vai te consumir, tudo aquilo que você não encara,",
+      "start_seconds": 29.027,
+      "end_seconds": 54.773,
+      "words": [
+        {
+          "text": "você",
+          "start_seconds": 29.027,
+          "end_seconds": 29.167,
+          "score": 0.997
+        },
+        {
+          "text": "pode",
+          "start_seconds": 29.207,
+          "end_seconds": 29.407,
+          "score": 0.791
+        },
+        {
+          "text": "dizer,",
+          "start_seconds": 29.427,
+          "end_seconds": 29.667,
+          "score": 0.945
+        },
+        {
+          "text": "não,",
+          "start_seconds": 29.707,
+          "end_seconds": 29.847,
+          "score": 0.77
+        },
+        {
+          "text": "eu",
+          "start_seconds": 29.927,
+          "end_seconds": 29.987,
+          "score": 0.162
+        },
+        {
+          "text": "não",
+          "start_seconds": 30.007,
+          "end_seconds": 30.147,
+          "score": 0.721
+        },
+        {
+          "text": "quero,",
+          "start_seconds": 30.267,
+          "end_seconds": 30.607,
+          "score": 0.891
+        },
+        {
+          "text": "para",
+          "start_seconds": 30.667,
+          "end_seconds": 30.807,
+          "score": 0.876
+        },
+        {
+          "text": "mim",
+          "start_seconds": 30.847,
+          "end_seconds": 30.967,
+          "score": 0.631
+        },
+        {
+          "text": "não",
+          "start_seconds": 31.007,
+          "end_seconds": 31.148,
+          "score": 0.742
+        },
+        {
+          "text": "dá,",
+          "start_seconds": 31.288,
+          "end_seconds": 31.548,
+          "score": 0.807
+        },
+        {
+          "text": "porque",
+          "start_seconds": 31.608,
+          "end_seconds": 31.848,
+          "score": 0.923
+        },
+        {
+          "text": "se",
+          "start_seconds": 31.928,
+          "end_seconds": 32.008,
+          "score": 0.631
+        },
+        {
+          "text": "tem",
+          "start_seconds": 32.068,
+          "end_seconds": 32.168,
+          "score": 0.48
+        },
+        {
+          "text": "alguém",
+          "start_seconds": 32.228,
+          "end_seconds": 32.448,
+          "score": 0.833
+        },
+        {
+          "text": "que",
+          "start_seconds": 32.468,
+          "end_seconds": 32.588,
+          "score": 0.619
+        },
+        {
+          "text": "sabe",
+          "start_seconds": 32.688,
+          "end_seconds": 32.928,
+          "score": 0.991
+        },
+        {
+          "text": "daquilo",
+          "start_seconds": 32.968,
+          "end_seconds": 33.248,
+          "score": 0.871
+        },
+        {
+          "text": "que",
+          "start_seconds": 33.288,
+          "end_seconds": 33.388,
+          "score": 0.673
+        },
+        {
+          "text": "Deus",
+          "start_seconds": 33.488,
+          "end_seconds": 33.748,
+          "score": 0.999
+        },
+        {
+          "text": "tem",
+          "start_seconds": 33.808,
+          "end_seconds": 33.948,
+          "score": 0.851
+        },
+        {
+          "text": "para",
+          "start_seconds": 33.988,
+          "end_seconds": 34.108,
+          "score": 0.875
+        },
+        {
+          "text": "a",
+          "start_seconds": 34.128,
+          "end_seconds": 34.148,
+          "score": 0.006
+        },
+        {
+          "text": "sua",
+          "start_seconds": 34.208,
+          "end_seconds": 34.348,
+          "score": 0.699
+        },
+        {
+          "text": "vida,",
+          "start_seconds": 34.408,
+          "end_seconds": 34.648,
+          "score": 0.942
+        },
+        {
+          "text": "é",
+          "start_seconds": 34.668,
+          "end_seconds": 34.708,
+          "score": 0.993
+        },
+        {
+          "text": "você,",
+          "start_seconds": 34.768,
+          "end_seconds": 35.208,
+          "score": 1
+        },
+        {
+          "text": "e",
+          "start_seconds": 35.409,
+          "end_seconds": 35.449,
+          "score": 1
+        },
+        {
+          "text": "você",
+          "start_seconds": 35.509,
+          "end_seconds": 35.949,
+          "score": 0.911
+        },
+        {
+          "text": "mais",
+          "start_seconds": 36.009,
+          "end_seconds": 36.189,
+          "score": 0.969
+        },
+        {
+          "text": "do",
+          "start_seconds": 36.229,
+          "end_seconds": 36.289,
+          "score": 1
+        },
+        {
+          "text": "que",
+          "start_seconds": 36.329,
+          "end_seconds": 36.449,
+          "score": 0.679
+        },
+        {
+          "text": "ninguém",
+          "start_seconds": 36.489,
+          "end_seconds": 36.789,
+          "score": 0.881
+        },
+        {
+          "text": "sabe,",
+          "start_seconds": 36.929,
+          "end_seconds": 37.269,
+          "score": 0.991
+        },
+        {
+          "text": "o",
+          "start_seconds": 37.289,
+          "end_seconds": 37.309,
+          "score": 0.968
+        },
+        {
+          "text": "que",
+          "start_seconds": 37.349,
+          "end_seconds": 37.569,
+          "score": 0.776
+        },
+        {
+          "text": "você",
+          "start_seconds": 37.609,
+          "end_seconds": 37.849,
+          "score": 0.979
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 37.929,
+          "end_seconds": 38.369,
+          "score": 0.841
+        },
+        {
+          "text": "ajustar",
+          "start_seconds": 38.389,
+          "end_seconds": 38.929,
+          "score": 0.859
+        },
+        {
+          "text": "na",
+          "start_seconds": 38.969,
+          "end_seconds": 39.049,
+          "score": 0.976
+        },
+        {
+          "text": "sua",
+          "start_seconds": 39.129,
+          "end_seconds": 39.269,
+          "score": 0.98
+        },
+        {
+          "text": "vida,",
+          "start_seconds": 39.329,
+          "end_seconds": 39.549,
+          "score": 0.737
+        },
+        {
+          "text": "os",
+          "start_seconds": 39.569,
+          "end_seconds": 39.649,
+          "score": 0.861
+        },
+        {
+          "text": "problemas",
+          "start_seconds": 39.71,
+          "end_seconds": 40.27,
+          "score": 0.753
+        },
+        {
+          "text": "que",
+          "start_seconds": 40.31,
+          "end_seconds": 40.41,
+          "score": 0.719
+        },
+        {
+          "text": "você",
+          "start_seconds": 40.45,
+          "end_seconds": 40.69,
+          "score": 0.978
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 40.75,
+          "end_seconds": 41.11,
+          "score": 0.665
+        },
+        {
+          "text": "encarar,",
+          "start_seconds": 41.15,
+          "end_seconds": 41.61,
+          "score": 0.868
+        },
+        {
+          "text": "e",
+          "start_seconds": 41.93,
+          "end_seconds": 41.99,
+          "score": 0.94
+        },
+        {
+          "text": "as",
+          "start_seconds": 42.05,
+          "end_seconds": 42.25,
+          "score": 0.989
+        },
+        {
+          "text": "coisas",
+          "start_seconds": 42.33,
+          "end_seconds": 42.79,
+          "score": 0.716
+        },
+        {
+          "text": "que",
+          "start_seconds": 42.87,
+          "end_seconds": 42.97,
+          "score": 0.698
+        },
+        {
+          "text": "você",
+          "start_seconds": 43.01,
+          "end_seconds": 43.23,
+          "score": 1
+        },
+        {
+          "text": "tem",
+          "start_seconds": 43.29,
+          "end_seconds": 43.41,
+          "score": 0.88
+        },
+        {
+          "text": "deixado",
+          "start_seconds": 43.47,
+          "end_seconds": 43.91,
+          "score": 0.926
+        },
+        {
+          "text": "de",
+          "start_seconds": 43.95,
+          "end_seconds": 44.071,
+          "score": 0.77
+        },
+        {
+          "text": "lado,",
+          "start_seconds": 44.131,
+          "end_seconds": 44.591,
+          "score": 0.929
+        },
+        {
+          "text": "e",
+          "start_seconds": 44.831,
+          "end_seconds": 44.871,
+          "score": 0.971
+        },
+        {
+          "text": "Deus",
+          "start_seconds": 44.911,
+          "end_seconds": 44.991,
+          "score": 0.075
+        },
+        {
+          "text": "está",
+          "start_seconds": 45.011,
+          "end_seconds": 45.171,
+          "score": 0.438
+        },
+        {
+          "text": "dizendo,",
+          "start_seconds": 45.211,
+          "end_seconds": 45.551,
+          "score": 0.496
+        },
+        {
+          "text": "enfrenta,",
+          "start_seconds": 45.571,
+          "end_seconds": 46.191,
+          "score": 0.885
+        },
+        {
+          "text": "porque",
+          "start_seconds": 46.231,
+          "end_seconds": 46.471,
+          "score": 0.945
+        },
+        {
+          "text": "é",
+          "start_seconds": 46.491,
+          "end_seconds": 46.511,
+          "score": 0
+        },
+        {
+          "text": "no",
+          "start_seconds": 46.551,
+          "end_seconds": 46.631,
+          "score": 0.443
+        },
+        {
+          "text": "enfrentamento",
+          "start_seconds": 46.651,
+          "end_seconds": 47.551,
+          "score": 0.778
+        },
+        {
+          "text": "que",
+          "start_seconds": 47.571,
+          "end_seconds": 47.671,
+          "score": 0.71
+        },
+        {
+          "text": "vem",
+          "start_seconds": 47.731,
+          "end_seconds": 47.851,
+          "score": 0.659
+        },
+        {
+          "text": "a",
+          "start_seconds": 47.871,
+          "end_seconds": 47.891,
+          "score": 0.982
+        },
+        {
+          "text": "transformação,",
+          "start_seconds": 47.931,
+          "end_seconds": 48.652,
+          "score": 0.876
+        },
+        {
+          "text": "tudo",
+          "start_seconds": 48.792,
+          "end_seconds": 48.972,
+          "score": 0.799
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 48.992,
+          "end_seconds": 49.212,
+          "score": 0.883
+        },
+        {
+          "text": "que",
+          "start_seconds": 49.232,
+          "end_seconds": 49.312,
+          "score": 0.837
+        },
+        {
+          "text": "você",
+          "start_seconds": 49.372,
+          "end_seconds": 49.672,
+          "score": 0.999
+        },
+        {
+          "text": "não",
+          "start_seconds": 49.772,
+          "end_seconds": 49.892,
+          "score": 0.666
+        },
+        {
+          "text": "enfrenta,",
+          "start_seconds": 49.952,
+          "end_seconds": 50.732,
+          "score": 0.975
+        },
+        {
+          "text": "vai",
+          "start_seconds": 51.372,
+          "end_seconds": 51.492,
+          "score": 0.854
+        },
+        {
+          "text": "te",
+          "start_seconds": 51.512,
+          "end_seconds": 51.572,
+          "score": 0.501
+        },
+        {
+          "text": "consumir,",
+          "start_seconds": 51.652,
+          "end_seconds": 52.172,
+          "score": 0.92
+        },
+        {
+          "text": "tudo",
+          "start_seconds": 52.432,
+          "end_seconds": 52.572,
+          "score": 1
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 52.612,
+          "end_seconds": 52.813,
+          "score": 0.981
+        },
+        {
+          "text": "que",
+          "start_seconds": 52.853,
+          "end_seconds": 52.933,
+          "score": 0.811
+        },
+        {
+          "text": "você",
+          "start_seconds": 52.973,
+          "end_seconds": 53.253,
+          "score": 0.964
+        },
+        {
+          "text": "não",
+          "start_seconds": 53.313,
+          "end_seconds": 53.453,
+          "score": 0.722
+        },
+        {
+          "text": "encara,",
+          "start_seconds": 53.513,
+          "end_seconds": 54.773,
+          "score": 0.987
+        }
+      ]
+    },
+    {
+      "text": "vai te destruir, tudo aquilo que você foge um dia vai te encontrar, então para você viver aquilo que o céu tem para a sua vida, Deus está te dizendo hoje, enfrente aquilo que precisa ser enfrentado, encare aquilo que precisa ser encarado, bata de frente com aquilo que precisa ser batido, vá para cima daquilo que precisa ser resolvido, porque você foge de tudo, menos do propósito de Deus sobre a sua vida,",
+      "start_seconds": 54.913,
+      "end_seconds": 79.192,
+      "words": [
+        {
+          "text": "vai",
+          "start_seconds": 54.913,
+          "end_seconds": 55.113,
+          "score": 0.785
+        },
+        {
+          "text": "te",
+          "start_seconds": 55.153,
+          "end_seconds": 55.233,
+          "score": 1
+        },
+        {
+          "text": "destruir,",
+          "start_seconds": 55.293,
+          "end_seconds": 55.814,
+          "score": 0.916
+        },
+        {
+          "text": "tudo",
+          "start_seconds": 56.014,
+          "end_seconds": 56.174,
+          "score": 0.876
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 56.194,
+          "end_seconds": 56.394,
+          "score": 0.935
+        },
+        {
+          "text": "que",
+          "start_seconds": 56.414,
+          "end_seconds": 56.514,
+          "score": 0.609
+        },
+        {
+          "text": "você",
+          "start_seconds": 56.574,
+          "end_seconds": 56.875,
+          "score": 1
+        },
+        {
+          "text": "foge",
+          "start_seconds": 57.035,
+          "end_seconds": 57.475,
+          "score": 0.879
+        },
+        {
+          "text": "um",
+          "start_seconds": 57.535,
+          "end_seconds": 57.575,
+          "score": 0.999
+        },
+        {
+          "text": "dia",
+          "start_seconds": 57.655,
+          "end_seconds": 57.835,
+          "score": 0.923
+        },
+        {
+          "text": "vai",
+          "start_seconds": 57.915,
+          "end_seconds": 58.056,
+          "score": 0.917
+        },
+        {
+          "text": "te",
+          "start_seconds": 58.116,
+          "end_seconds": 58.196,
+          "score": 0.752
+        },
+        {
+          "text": "encontrar,",
+          "start_seconds": 58.216,
+          "end_seconds": 58.836,
+          "score": 0.841
+        },
+        {
+          "text": "então",
+          "start_seconds": 59.457,
+          "end_seconds": 59.717,
+          "score": 0.758
+        },
+        {
+          "text": "para",
+          "start_seconds": 59.737,
+          "end_seconds": 59.877,
+          "score": 0.965
+        },
+        {
+          "text": "você",
+          "start_seconds": 59.937,
+          "end_seconds": 60.197,
+          "score": 1
+        },
+        {
+          "text": "viver",
+          "start_seconds": 60.257,
+          "end_seconds": 60.477,
+          "score": 0.862
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 60.517,
+          "end_seconds": 60.738,
+          "score": 0.861
+        },
+        {
+          "text": "que",
+          "start_seconds": 60.778,
+          "end_seconds": 60.878,
+          "score": 0.793
+        },
+        {
+          "text": "o",
+          "start_seconds": 60.898,
+          "end_seconds": 60.938,
+          "score": 0.79
+        },
+        {
+          "text": "céu",
+          "start_seconds": 61.138,
+          "end_seconds": 61.538,
+          "score": 0.806
+        },
+        {
+          "text": "tem",
+          "start_seconds": 61.638,
+          "end_seconds": 61.838,
+          "score": 0.779
+        },
+        {
+          "text": "para",
+          "start_seconds": 61.879,
+          "end_seconds": 62.019,
+          "score": 0.818
+        },
+        {
+          "text": "a",
+          "start_seconds": 62.039,
+          "end_seconds": 62.059,
+          "score": 0
+        },
+        {
+          "text": "sua",
+          "start_seconds": 62.139,
+          "end_seconds": 62.299,
+          "score": 0.995
+        },
+        {
+          "text": "vida,",
+          "start_seconds": 62.459,
+          "end_seconds": 62.859,
+          "score": 1
+        },
+        {
+          "text": "Deus",
+          "start_seconds": 62.939,
+          "end_seconds": 63.16,
+          "score": 0.639
+        },
+        {
+          "text": "está",
+          "start_seconds": 63.18,
+          "end_seconds": 63.32,
+          "score": 0.81
+        },
+        {
+          "text": "te",
+          "start_seconds": 63.36,
+          "end_seconds": 63.42,
+          "score": 0.25
+        },
+        {
+          "text": "dizendo",
+          "start_seconds": 63.46,
+          "end_seconds": 63.88,
+          "score": 0.846
+        },
+        {
+          "text": "hoje,",
+          "start_seconds": 63.96,
+          "end_seconds": 64.28,
+          "score": 0.869
+        },
+        {
+          "text": "enfrente",
+          "start_seconds": 64.421,
+          "end_seconds": 65.061,
+          "score": 0.869
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 65.101,
+          "end_seconds": 65.481,
+          "score": 0.669
+        },
+        {
+          "text": "que",
+          "start_seconds": 65.521,
+          "end_seconds": 65.621,
+          "score": 0.711
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 65.681,
+          "end_seconds": 66.142,
+          "score": 0.94
+        },
+        {
+          "text": "ser",
+          "start_seconds": 66.242,
+          "end_seconds": 66.342,
+          "score": 0.79
+        },
+        {
+          "text": "enfrentado,",
+          "start_seconds": 66.362,
+          "end_seconds": 66.942,
+          "score": 0.937
+        },
+        {
+          "text": "encare",
+          "start_seconds": 67.203,
+          "end_seconds": 67.823,
+          "score": 0.938
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 67.863,
+          "end_seconds": 68.163,
+          "score": 0.759
+        },
+        {
+          "text": "que",
+          "start_seconds": 68.203,
+          "end_seconds": 68.304,
+          "score": 0.745
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 68.364,
+          "end_seconds": 68.744,
+          "score": 0.671
+        },
+        {
+          "text": "ser",
+          "start_seconds": 68.924,
+          "end_seconds": 69.024,
+          "score": 0.332
+        },
+        {
+          "text": "encarado,",
+          "start_seconds": 69.084,
+          "end_seconds": 69.765,
+          "score": 0.957
+        },
+        {
+          "text": "bata",
+          "start_seconds": 69.825,
+          "end_seconds": 70.165,
+          "score": 0.904
+        },
+        {
+          "text": "de",
+          "start_seconds": 70.185,
+          "end_seconds": 70.245,
+          "score": 0.625
+        },
+        {
+          "text": "frente",
+          "start_seconds": 70.365,
+          "end_seconds": 70.785,
+          "score": 0.897
+        },
+        {
+          "text": "com",
+          "start_seconds": 70.846,
+          "end_seconds": 70.946,
+          "score": 0.779
+        },
+        {
+          "text": "aquilo",
+          "start_seconds": 70.986,
+          "end_seconds": 71.186,
+          "score": 0.833
+        },
+        {
+          "text": "que",
+          "start_seconds": 71.206,
+          "end_seconds": 71.306,
+          "score": 0.668
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 71.366,
+          "end_seconds": 71.766,
+          "score": 0.72
+        },
+        {
+          "text": "ser",
+          "start_seconds": 71.786,
+          "end_seconds": 71.846,
+          "score": 0
+        },
+        {
+          "text": "batido,",
+          "start_seconds": 71.866,
+          "end_seconds": 72.367,
+          "score": 0.925
+        },
+        {
+          "text": "vá",
+          "start_seconds": 72.407,
+          "end_seconds": 72.527,
+          "score": 1
+        },
+        {
+          "text": "para",
+          "start_seconds": 72.587,
+          "end_seconds": 72.747,
+          "score": 0.904
+        },
+        {
+          "text": "cima",
+          "start_seconds": 72.927,
+          "end_seconds": 73.247,
+          "score": 0.985
+        },
+        {
+          "text": "daquilo",
+          "start_seconds": 73.568,
+          "end_seconds": 73.868,
+          "score": 0.728
+        },
+        {
+          "text": "que",
+          "start_seconds": 73.888,
+          "end_seconds": 73.968,
+          "score": 0.836
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 74.028,
+          "end_seconds": 74.288,
+          "score": 0.569
+        },
+        {
+          "text": "ser",
+          "start_seconds": 74.308,
+          "end_seconds": 74.428,
+          "score": 0.606
+        },
+        {
+          "text": "resolvido,",
+          "start_seconds": 74.488,
+          "end_seconds": 75.209,
+          "score": 0.929
+        },
+        {
+          "text": "porque",
+          "start_seconds": 75.349,
+          "end_seconds": 75.569,
+          "score": 0.869
+        },
+        {
+          "text": "você",
+          "start_seconds": 75.589,
+          "end_seconds": 75.749,
+          "score": 0.339
+        },
+        {
+          "text": "foge",
+          "start_seconds": 75.889,
+          "end_seconds": 76.19,
+          "score": 0.82
+        },
+        {
+          "text": "de",
+          "start_seconds": 76.21,
+          "end_seconds": 76.31,
+          "score": 0.778
+        },
+        {
+          "text": "tudo,",
+          "start_seconds": 76.45,
+          "end_seconds": 76.73,
+          "score": 0.91
+        },
+        {
+          "text": "menos",
+          "start_seconds": 76.79,
+          "end_seconds": 77.05,
+          "score": 0.939
+        },
+        {
+          "text": "do",
+          "start_seconds": 77.09,
+          "end_seconds": 77.17,
+          "score": 0.505
+        },
+        {
+          "text": "propósito",
+          "start_seconds": 77.25,
+          "end_seconds": 77.811,
+          "score": 0.895
+        },
+        {
+          "text": "de",
+          "start_seconds": 77.831,
+          "end_seconds": 77.891,
+          "score": 0.979
+        },
+        {
+          "text": "Deus",
+          "start_seconds": 77.951,
+          "end_seconds": 78.131,
+          "score": 0.796
+        },
+        {
+          "text": "sobre",
+          "start_seconds": 78.171,
+          "end_seconds": 78.331,
+          "score": 0.898
+        },
+        {
+          "text": "a",
+          "start_seconds": 78.351,
+          "end_seconds": 78.391,
+          "score": 0.506
+        },
+        {
+          "text": "sua",
+          "start_seconds": 78.451,
+          "end_seconds": 78.592,
+          "score": 0.941
+        },
+        {
+          "text": "vida,",
+          "start_seconds": 78.652,
+          "end_seconds": 79.192,
+          "score": 1
+        }
+      ]
+    }
+  ]
+}

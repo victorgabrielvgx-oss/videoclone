@@ -1,0 +1,14 @@
+{
+  "name": "proposito-de-deus-video",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "hypit": {
+    "project": true
+  },
+  "devDependencies": {
+    "@fontsource-variable/montserrat": "^5.3.0",
+    "@fontsource-variable/playfair-display": "^5.3.0",
+    "@hypit/hypit": "^0.3.6"
+  }
+}

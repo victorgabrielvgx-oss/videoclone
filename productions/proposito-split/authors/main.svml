@@ -1,0 +1,135 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import from="@hypit/script@1"/>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="mediaop" from="@hypit/media-operations@1"/>
+  <import as="whisperx" from="@hypit/whisperx@1"/>
+  <import as="semantic" from="@hypit/narrative-temporal@1"/>
+  <import as="narrative-caption" from="@hypit/narrative-caption@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="caption-fine" from="@hypit/caption-fine@1"/>
+  <import as="fonts" from="@hypit/fontsource@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="look" source="./look.svs"/>
+
+  <!-- A pregação inteira é uma única performance gravada (A-roll retida).
+       `||` separa as legendas; @{...} marca trechos e momentos usados pela composição. -->
+  <script id="story">
+    <sermon>
+      @{hook}Você foge de tudo, menos do propósito{key} de Deus{key} sobre a sua vida.@{/hook} ||
+      @{reveal!}Porque isso é || natural do ser humano. ||
+      A gente quer fugir || daquilo que nos dá medo, || daquilo que nos confronta, ||
+      daquilo que vai fazer mal. || É melhor deixar || para depois. ||
+      Só que quanto mais || eu adio, || quanto mais eu demoro, || quanto mais eu empurro, ||
+      essa dívida || vai ficando maior. ||
+      Você pode se esconder || o que for, || onde for, || como você quiser. ||
+      Mas onde você for, || Deus te acha. ||
+      Você pode dizer, || não, eu não quero, || para mim não dá, ||
+      porque se tem alguém || que sabe daquilo || que Deus tem || para a sua vida, || é você, ||
+      e você mais do que ninguém sabe, || o que você precisa || ajustar na sua vida, ||
+      os problemas || que você precisa encarar, || e as coisas || que você tem deixado de lado, ||
+      e Deus está dizendo, || enfrenta, || porque é no enfrentamento || que vem a transformação, ||
+      tudo aquilo que você || não enfrenta, || vai te consumir, ||
+      tudo aquilo que você || não encara, || vai te destruir, ||
+      @{card-in!}@{echo}tudo aquilo que você foge, um dia vai te encontrar,@{/echo} ||
+      @{card-out!}então para você viver || aquilo que o céu tem || para a sua vida, ||
+      Deus está te dizendo hoje, || enfrente aquilo || que precisa ser enfrentado, ||
+      encare aquilo || que precisa ser encarado, ||
+      bata de frente || com aquilo que precisa || ser batido, ||
+      vá para cima || daquilo que precisa || ser resolvido, ||
+      @{closing}porque você foge || de tudo, menos do || propósito de Deus || sobre a sua vida.@{/closing}
+    </sermon>
+  </script>
+
+  <!-- Espaço: tela vertical 1080×1920; o pregador ocupa o topo, as legendas a base. -->
+  <space:Canvas id="vertical" width="1080" height="1920"/>
+  <space:Frame id="full" within={vertical.bounds} left="0%" top="0%" right="100%" bottom="100%"/>
+  <space:Frame id="speaker-frame" within={vertical.bounds} left="0px" top="0px" right="1080px" bottom="1000px"/>
+  <space:Extent id="card-size" width="1080" height="1920"/>
+  <!-- Amplia 1,25×: a faixa y 150–950 do original preenche o quadro de 1000 px;
+       as legendas gravadas (y ≈ 1095+) ficam abaixo do recorte. -->
+  <space:Map id="speaker-zoom" xx="1.25" xy="0" yx="0" yy="1.25" tx="-135" ty="-187.5"/>
+
+  <!-- Material fornecido -->
+  <asset:Video id="sermon-file" src="../../../references/proposito-de-deus/source.mp4"/>
+  <asset:Image id="white-card" src="../assets/white-card.png"/>
+  <asset:Image id="black-card" src="../assets/black-card.png"/>
+
+  <time:Clock id="clock" frame-rate="30"/>
+  <mediaop:Normalize id="sermon-media" source={sermon-file} clock={clock}
+    video="primary-moving" audio="default" span-authority="video"/>
+  <whisperx:Alignment id="sermon-semantic" narrative={story}
+    segment={story.segment.sermon} media={sermon-media.media}
+    domain={sermon-media.domain} language="pt"/>
+
+  <time:Timeline id="program" clock={clock} end="sermon.end">
+    <time:Window id="sermon" from="start" for={sermon-media.extent}/>
+  </time:Timeline>
+
+  <semantic:Projection id="story-time" narrative={story} timeline={program.timeline}>
+    <semantic:Map alignment={sermon-semantic.alignment} domain={sermon-media.domain} window={program.sermon}/>
+  </semantic:Projection>
+
+  <!-- Eventos ancorados nas palavras, não em segundos -->
+  <semantic:Window id="hook" projection={story-time} during={story.selection.hook}/>
+  <semantic:Window id="echo" projection={story-time} during={story.selection.echo}/>
+  <semantic:Window id="closing" projection={story-time} during={story.selection.closing}/>
+  <semantic:Instant id="reveal" projection={story-time} at={story.moment.reveal}/>
+  <semantic:Instant id="card-in" projection={story-time} at={story.moment.card-in}/>
+  <semantic:Instant id="card-out" projection={story-time} at={story.moment.card-out}/>
+  <time:Window id="white-card-window" timeline={program.timeline} from="start" until={reveal}/>
+  <time:Window id="black-card-window" timeline={program.timeline} from={card-in} until={card-out}/>
+
+  <audio:Track id="sermon-sound" timeline={program.timeline}>
+    <audio:Clip id="sermon-audio" source={sermon-media.media} during={program.sermon}/>
+  </audio:Track>
+
+  <!-- O vídeo original é ampliado e alinhado ao topo: rosto e gestos ficam,
+       a faixa de legendas gravadas (≈58% da altura) fica fora do quadro. -->
+  <visual:Track id="speaker" timeline={program.timeline}>
+    <visual:Clip id="sermon-picture" media={sermon-media.media} during={program.sermon}
+      frame={speaker-frame} z="10" mapping={speaker-zoom}
+      treatment={look.visual.speaker}/>
+  </visual:Track>
+
+  <visual:Track id="cards" timeline={program.timeline}>
+    <visual:Clip id="hook-card" image={white-card} extent={card-size}
+      during={white-card-window} frame={full} z="50" fit="cover"/>
+    <visual:Clip id="echo-card" image={black-card} extent={card-size}
+      during={black-card-window} frame={full} z="50" fit="cover"/>
+  </visual:Track>
+
+  <fonts:Face id="sans" package="@fontsource-variable/montserrat" weight="800" style="normal"/>
+  <fonts:Face id="sans-heavy" package="@fontsource-variable/montserrat" weight="900" style="normal"/>
+  <fonts:Face id="serif-italic" package="@fontsource-variable/playfair-display" weight="500" style="italic"/>
+  <caption-fine:Style id="base-style" recipe={look.caption.base} font={sans}/>
+  <caption-fine:Style id="hook-style" recipe={look.caption.hook} font={sans-heavy}/>
+  <caption-fine:Style id="echo-style" recipe={look.caption.echo} font={serif-italic}/>
+  <caption-fine:Style id="closing-style" recipe={look.caption.closing} font={serif-italic}/>
+
+  <narrative-caption:Timing id="caption-timing" document={story.caption}
+    binding={story.caption-binding} projection={story-time}/>
+  <caption-fine:Caption id="captions" document={story.caption} timing={caption-timing}
+    timeline={program.timeline} within={vertical.bounds}>
+    <caption-fine:Use style={base-style}/>
+    <caption-fine:Use during={hook} style={hook-style}/>
+    <caption-fine:Use during={echo} style={echo-style}/>
+    <caption-fine:Use during={closing} style={closing-style}/>
+  </caption-fine:Caption>
+
+  <film:Film id="main" canvas={vertical.canvas} timeline={program.timeline}
+    appearance={look.film.vertical}>
+    <film:Track source={speaker.visual}/>
+    <film:Track source={sermon-sound.audio}/>
+    <film:Track source={cards.visual}/>
+    <film:Track source={captions.visual}/>
+  </film:Film>
+
+  <html:Video id="final" composition={main.composition} timeline={program.timeline}/>
+  <html:Video id="preview-hook" composition={main.composition} timeline={program.timeline}
+    start-frame="0" end-frame-exclusive="210"/>
+</svml>
